@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there, I'm Akshayasri! 👋
 
-<!--
-**akshayasriai273-cyber/akshayasriai273-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Sc AIML Student (2nd Year)
+🤖 Aspiring ML/AI Engineer
+📍 Coimbatore, Tamil Nadu
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🔭 Currently working on ML Projects
+- 🌱 Learning Deep Learning & NLP
+- 💻 Self-studying DSA
+- 🎯 Goal: ML/AI Engineer via Campus Placement
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- Python | Machine Learning | Deep Learning
+- Pandas | NumPy | Scikit-learn
+- Git | GitHub | Jupyter Notebook
+
+## 📂 Projects
+- 🏦 [Loan Approval Prediction](https://github.com/akshayasriai273-cyber/loan-project)
+
+## 📫 Connect With Me
+- GitHub: [@akshayasriai273-cyber](https://github.com/akshayasriai273-cyber)
